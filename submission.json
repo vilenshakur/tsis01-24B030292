@@ -1,7 +1,7 @@
 {
   "student_id": "24B030292",
   "full_name": "Gridassov Vilen",
-  "group": "",
+  "group": "Tue, 16 - 19",
   "site_url": "https://vilenshakur.github.io/tsis01-24B030292/",
   "repo_url": "https://github.com/vilenshakur/tsis01-24B030292",
   "release_tag": "v1.0",
@@ -13,7 +13,5 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": [
-    "Student group is not confirmed"
-  ]
+  "known_limitations": []
 }
