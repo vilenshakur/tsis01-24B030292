@@ -1,1 +1,29 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language on every main page,high,1
+FR-02,FR,,Every main section is identified with a data-section marker,high,1
+FR-03,FR,,Navigation links reach education subjects activities projects plans contact and privacy,high,1
+FR-04,FR,,The home page presents the student's name major and introduction,high,1
+FR-05,FR,,The site presents education and subject portfolio,high,1
+FR-06,FR,,The site presents activities projects plans contact and privacy,high,1
+FR-07,FR,,The language choice is remembered for later visits,medium,2
+FR-08,FR,,The mobile navigation can be opened and closed,medium,2
+NFR-01,NFR,,Responsive layout must not horizontally scroll at 375 px,high,1
+NFR-02,NFR,,All essential content must be complete in Kazakh Russian and English,high,1
+NFR-03,NFR,,All pages must use UTF-8 semantic HTML and a viewport meta tag,high,1
+NFR-04,NFR,,The interface must be keyboard accessible and respect reduced motion,high,2
+NFR-05,NFR,,No analytics secrets personal addresses grades or private files may be published,high,1
+NFR-06,NFR,,Public assets and URLs must use HTTPS,high,2
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all key text is Russian",high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh,high,1
+AC-02,AC,US-02,"Given the home page, When I select KZ, Then html lang is kk and key text is Kazakh",high,1
+US-03,US,FR-01,As a visitor I want to read the site in English,high,1
+AC-03,AC,US-03,"Given the home page, When I select EN, Then html lang is en and key text is English",high,1
+US-04,US,FR-03,As a visitor I want to navigate directly to portfolio sections,high,1
+AC-04,AC,US-04,"Given the desktop or mobile navigation, When I select a section link, Then the browser reaches that section",high,1
+US-05,US,FR-07,As a returning visitor I want my language choice to remain selected,medium,2
+AC-05,AC,US-05,"Given a selected language, When I reload the page, Then the saved language remains active",medium,2
+US-06,US,NFR-01,As a phone visitor I want to use the site without horizontal scrolling,high,2
+AC-06,AC,US-06,"Given a 375 px viewport, When the page loads, Then document scrollWidth is not greater than innerWidth",high,2
+US-07,US,FR-08,As a mobile visitor I want to open the compact menu,medium,2
+AC-07,AC,US-07,"Given a viewport below 800 px, When I press Menu, Then navigation links become visible",medium,2

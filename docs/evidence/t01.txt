@@ -1,0 +1,5 @@
+Action: click data-testid=lang-ru
+Observed: documentElement.lang changed to ru
+Observed: Russian title and visible section text displayed
+Result: PASS
+Date: 2026-12-06

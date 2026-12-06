@@ -1,0 +1,5 @@
+Action: click data-testid=lang-kk
+Observed: documentElement.lang changed from en to kk
+Observed: Kazakh navigation and content displayed
+Result: PASS
+Date: 2026-12-06

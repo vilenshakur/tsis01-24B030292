@@ -1,4 +1,4 @@
 URL: https://
 Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Test credentials: not required
+Known limitations: Public HTTPS hosting URL and Student group remain pending; final launch evidence must be added after deployment.

@@ -1,0 +1,6 @@
+Browser: Playwright-integrated Chromium
+Viewport: 375 x 812
+innerWidth: 375
+documentElement.scrollWidth: 360
+Result: PASS - no horizontal overflow
+Date: 2026-12-06

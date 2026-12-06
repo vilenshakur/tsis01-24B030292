@@ -1,2 +1,3 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/vilenshakur/tsis01-24B030292
+Vibe/AI coding platform: GitHub Copilot
+Public project: This repository
