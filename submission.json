@@ -2,7 +2,7 @@
   "student_id": "24B030292",
   "full_name": "Gridassov Vilen",
   "group": "",
-  "site_url": "https://",
+  "site_url": "https://vilenshakur.github.io/tsis01-24B030292/",
   "repo_url": "https://github.com/vilenshakur/tsis01-24B030292",
   "release_tag": "v1.0",
   "vibe_platform": "GitHub Copilot",
@@ -14,7 +14,6 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Public hosting URL is not configured yet",
     "Student group is not confirmed"
   ]
 }

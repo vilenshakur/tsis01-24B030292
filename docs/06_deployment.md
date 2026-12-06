@@ -1,17 +1,17 @@
 # Deployment
 
 ## Hosting target
-A GitHub Pages deployment is prepared for HTTPS testing. The preferred course deployment target remains a free InfinityFree subdomain with an HTTPS URL. No domain or hosting purchase is required.
+GitHub Pages deploys `src/` through GitHub Actions to HTTPS.
 
 ## Public URL
-Pending final GitHub Pages activation or InfinityFree upload.
+https://vilenshakur.github.io/tsis01-24B030292/
 
 ## Launch evidence
-Record the final deployed URL, screenshot, commit SHA, tag and HTTPS check in this document before submission.
+The public URL loads in Chromium. English, Russian and Kazakh language switching changes document language and title. A 375 px check measured 360 px document scroll width against 375 px viewport width. Final screenshots and commit/tag SHA will be added as release evidence.
 
 ## Backup and rollback
 The public GitHub repository provides source backup. Rollback uses the previous tagged commit or a GitHub Pages redeploy from `main`.
 
 ## Launch limitations
-The public hosting URL was not available during the initial implementation pass. Unknown Student group and site URL remain pending real information rather than fabricated values.
+The Student group remains pending exact confirmation. GitHub Pages is used for the free HTTPS deployment because it requires no purchase.
 

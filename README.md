@@ -8,7 +8,7 @@
 
 ## Links
 - Repository: https://github.com/vilenshakur/tsis01-24B030292
-- Public website: pending InfinityFree deployment
+- Public website: https://vilenshakur.github.io/tsis01-24B030292/
 
 ## Scope
 A static, responsive and accessible personal portfolio in Kazakh, Russian and English. The site presents education, subjects, activities, projects, future plans, contact information and a privacy statement.

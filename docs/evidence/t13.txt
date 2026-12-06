@@ -1,0 +1,7 @@
+Deployed URL: https://vilenshakur.github.io/tsis01-24B030292/
+Protocol: HTTPS
+English: PASS - html lang en
+Russian: PASS - html lang ru and Russian title
+Kazakh: PASS - html lang kk and Kazakh title
+375 px: PASS - scrollWidth 360, innerWidth 375
+Date: 2026-12-06

@@ -1,4 +1,4 @@
-URL: https://
+URL: https://vilenshakur.github.io/tsis01-24B030292/
 Commit: v1.0
 Test credentials: not required
-Known limitations: Public HTTPS hosting URL and Student group remain pending; final launch evidence must be added after deployment.
+Known limitations: Student group remains pending exact confirmation.
