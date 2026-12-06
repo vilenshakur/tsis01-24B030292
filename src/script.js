@@ -1,0 +1,46 @@
+const translations = {
+  en: {
+    brandName:'Gridassov Vilen', introEyebrow:'Software Engineering Student', introTitle:'Building thoughtful digital products.', introText:'I study software engineering and use code, design and clear communication to turn ideas into useful, accessible experiences.', viewWork:'View my work', getInTouch:'Get in touch', portraitText:'KBTU · Software Engineering', navEducation:'Education', navSubjects:'Portfolio', navProjects:'Projects', navContact:'Contact', educationEyebrow:'Background', educationTitle:'Education', educationKbtuDate:'2025 — now', educationKbtu:'Kazakh-British Technical University', educationMajor:'Major: Software Engineering', educationSchoolDate:'Previous', educationSchool:'Secondary School', educationSchoolText:'A strong foundation in mathematics and natural sciences.', subjectsEyebrow:'Learning portfolio', subjectsTitle:'Selected subjects', subjectOneTitle:'Software Design', subjectOneText:'Requirements, UML, architecture and maintainable component structures.', subjectTwoTitle:'Programming', subjectTwoText:'Algorithms and practical coding with attention to correctness and readability.', subjectThreeTitle:'Web Development', subjectThreeText:'Semantic HTML, responsive CSS and accessible JavaScript interactions.', activitiesEyebrow:'Beyond the classroom', activitiesTitle:'Activities & interests', activityOneTitle:'Problem solving', activityOneText:'Practising algorithms and turning complex tasks into clear steps.', activityTwoTitle:'Team projects', activityTwoText:'Working with peers through planning, review and constructive feedback.', activityThreeTitle:'Continuous learning', activityThreeText:'Exploring modern tools while keeping strong fundamentals.', projectsEyebrow:'Selected work', projectsTitle:'Projects & skills', projectTitle:'Multilingual Student Portfolio', projectText:'A responsive, accessible portfolio built with semantic HTML, modular CSS and vanilla JavaScript. It includes a persistent language selector and a privacy-focused content model.', plansEyebrow:'Future direction', plansTitle:'What comes next', plansText:'I plan to deepen my engineering fundamentals, contribute to practical team projects and build accessible systems that create measurable value.', contactEyebrow:'Contact', contactTitle:'Let’s connect.', privacyTitle:'Privacy', privacyText:'This portfolio does not collect personal data or use analytics. External links open third-party services governed by their own privacy policies.', footerText:'Built with HTML, CSS and JavaScript.'
+  },
+  ru: {
+    brandName:'Гридасов Вилен', introEyebrow:'Студент программной инженерии', introTitle:'Создаю продуманные цифровые продукты.', introText:'Я изучаю программную инженерию и применяю код, дизайн и ясное общение, чтобы превращать идеи в полезные и доступные решения.', viewWork:'Мои работы', getInTouch:'Связаться', portraitText:'КБТУ · Программная инженерия', navEducation:'Образование', navSubjects:'Портфолио', navProjects:'Проекты', navContact:'Контакты', educationEyebrow:'Профиль', educationTitle:'Образование', educationKbtuDate:'2025 — сейчас', educationKbtu:'Казахско-Британский технический университет', educationMajor:'Специальность: Программная инженерия', educationSchoolDate:'Ранее', educationSchool:'Средняя школа', educationSchoolText:'Прочная база по математике и естественным наукам.', subjectsEyebrow:'Учебное портфолио', subjectsTitle:'Избранные предметы', subjectOneTitle:'Проектирование ПО', subjectOneText:'Требования, UML, архитектура и поддерживаемая структура компонентов.', subjectTwoTitle:'Программирование', subjectTwoText:'Алгоритмы и практический код с вниманием к корректности и читаемости.', subjectThreeTitle:'Веб-разработка', subjectThreeText:'Семантический HTML, адаптивный CSS и доступные JavaScript-взаимодействия.', activitiesEyebrow:'Вне учебы', activitiesTitle:'Активности и интересы', activityOneTitle:'Решение задач', activityOneText:'Практика алгоритмов и разбиение сложных задач на понятные этапы.', activityTwoTitle:'Командные проекты', activityTwoText:'Совместная работа через планирование, ревью и конструктивную обратную связь.', activityThreeTitle:'Непрерывное обучение', activityThreeText:'Изучение современных инструментов при сохранении сильной базы.', projectsEyebrow:'Избранная работа', projectsTitle:'Проекты и навыки', projectTitle:'Многоязычный сайт-портфолио', projectText:'Адаптивное и доступное портфолио на семантическом HTML, модульном CSS и JavaScript. Включает выбор языка и ориентированный на приватность подход к содержимому.', plansEyebrow:'Будущее', plansTitle:'Следующие шаги', plansText:'Я планирую углубить инженерные основы, участвовать в практических командных проектах и создавать доступные системы, обеспечивающие заметный результат.', contactEyebrow:'Контакты', contactTitle:'Свяжитесь со мной.', privacyTitle:'Конфиденциальность', privacyText:'Сайт не собирает персональные данные и не использует аналитику. Внешние ссылки ведут на сторонние сервисы с собственными политиками конфиденциальности.', footerText:'Создано с HTML, CSS и JavaScript.'
+  },
+  kk: {
+    brandName:'Гридасов Вилен', introEyebrow:'Бағдарламалық инженерия студенті', introTitle:'Ойластырылған цифрлық өнімдер жасаймын.', introText:'Мен бағдарламалық инженерияны оқып, идеяларды пайдалы әрі қолжетімді шешімдерге айналдыру үшін код, дизайн және айқын коммуникацияны пайдаланамын.', viewWork:'Жұмыстарым', getInTouch:'Хабарласу', portraitText:'ҚБТУ · Бағдарламалық инженерия', navEducation:'Білім', navSubjects:'Портфолио', navProjects:'Жобалар', navContact:'Байланыс', educationEyebrow:'Білім', educationTitle:'Білім', educationKbtuDate:'2025 — қазіргі уақыт', educationKbtu:'Қазақ-Британ техникалық университеті', educationMajor:'Мамандық: Бағдарламалық инженерия', educationSchoolDate:'Бұрын', educationSchool:'Орта мектеп', educationSchoolText:'Математика мен жаратылыстану пәндерінен берік негіз.', subjectsEyebrow:'Оқу портфолиосы', subjectsTitle:'Таңдаулы пәндер', subjectOneTitle:'Бағдарламаны жобалау', subjectOneText:'Талаптар, UML, архитектура және қолдау көрсетілетін компонент құрылымы.', subjectTwoTitle:'Бағдарламалау', subjectTwoText:'Алгоритмдер мен практикалық кодтау: дұрыстық және оқылатындыққа назар аудару.', subjectThreeTitle:'Веб-әзірлеу', subjectThreeText:'Семантикалық HTML, адаптивті CSS және қолжетімді JavaScript өзара әрекеттері.', activitiesEyebrow:'Оқудан тыс', activitiesTitle:'Қызметтер мен қызығушылықтар', activityOneTitle:'Есептерді шешу', activityOneText:'Алгоритмдерді жаттықтыру және күрделі міндеттерді айқын қадамдарға бөлу.', activityTwoTitle:'Командалық жобалар', activityTwoText:'Жоспарлау, тексеру және сындарлы кері байланыс арқылы бірлесіп жұмыс істеу.', activityThreeTitle:'Үздіксіз оқу', activityThreeText:'Қатты іргелі білімді сақтай отырып, заманауи құралдарды зерделеу.', projectsEyebrow:'Таңдаулы жұмыс', projectsTitle:'Жобалар мен дағдылар', projectTitle:'Үш тілді студенттік портфолио', projectText:'Семантикалық HTML, модульдік CSS және JavaScript арқылы жасалған адаптивті әрі қолжетімді портфолио. Ол тіл таңдауын сақтап, құпиялылыққа бағытталған мазмұн үлгісін пайдаланады.', plansEyebrow:'Келешек бағыт', plansTitle:'Келесі қадамдар', plansText:'Мен инженерлік іргетастарымды тереңдетіп, практикалық командалық жобаларға қатысқым және айқын құндылық жасаған қолжетімді жүйелер құрғым келеді.', contactEyebrow:'Байланыс', contactTitle:'Байланысайық.', privacyTitle:'Құпиялылық', privacyText:'Бұл портфолио жеке деректерді жинамайды және аналитиканы пайдаланбайды. Сыртқы сілтемелер өз құпиялылық саясаты бар үшінші тарап қызметтеріне апарады.', footerText:'HTML, CSS және JavaScript көмегімен жасалды.'
+  }
+};
+
+const buttons = [...document.querySelectorAll('[data-lang]')];
+const menuButton = document.querySelector('[data-testid="menu"]');
+const navLinks = document.querySelector('#nav-links');
+
+function setLanguage(language) {
+  const dictionary = translations[language] || translations.en;
+  document.documentElement.lang = language;
+  document.querySelectorAll('[data-i18n]').forEach(element => {
+    const key = element.dataset.i18n;
+    if (dictionary[key]) element.textContent = dictionary[key];
+  });
+  buttons.forEach(button => {
+    const active = button.dataset.lang === language;
+    button.setAttribute('aria-pressed', String(active));
+  });
+  try { localStorage.setItem('portfolio-language', language); } catch (_) {}
+  document.title = language === 'kk' ? 'Студент портфолиосы — Бағдарламалық инженерия' : language === 'ru' ? 'Портфолио студента — Программная инженерия' : 'Student Portfolio — Software Engineering';
+}
+
+buttons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
+menuButton?.addEventListener('click', () => {
+  const open = menuButton.getAttribute('aria-expanded') === 'true';
+  menuButton.setAttribute('aria-expanded', String(!open));
+  navLinks.classList.toggle('open', !open);
+});
+navLinks?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  menuButton?.setAttribute('aria-expanded', 'false');
+  navLinks.classList.remove('open');
+}));
+
+document.getElementById('year').textContent = String(new Date().getFullYear());
+let savedLanguage = 'en';
+try { savedLanguage = localStorage.getItem('portfolio-language') || 'en'; } catch (_) {}
+setLanguage(savedLanguage);

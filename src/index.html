@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Student Portfolio — Software Engineering</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Portfolio home">
+        <span class="brand-mark">VS</span>
+        <span data-i18n="brandName">Vilen Shakur</span>
+      </a>
+      <button class="menu-button" type="button" data-testid="menu" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#education" data-i18n="navEducation">Education</a>
+        <a href="#subjects" data-i18n="navSubjects">Portfolio</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+      <div class="languages" aria-label="Language selector">
+        <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk">KZ</button>
+        <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru">RU</button>
+        <button type="button" data-testid="lang-en" data-lang="en" lang="en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="top" data-section="intro">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="introEyebrow">Software Engineering Student</p>
+        <h1 data-i18n="introTitle">Building thoughtful digital products.</h1>
+        <p class="lead" data-i18n="introText">I study software engineering and use code, design and clear communication to turn ideas into useful, accessible experiences.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects" data-i18n="viewWork">View my work</a>
+          <a class="button secondary" href="#contact" data-i18n="getInTouch">Get in touch</a>
+        </div>
+      </div>
+      <div class="portrait-card" aria-label="Portfolio profile illustration">
+        <div class="portrait-orbit"><span>SE</span></div>
+        <p data-i18n="portraitText">KBTU · Software Engineering</p>
+      </div>
+    </section>
+
+    <section class="section container" id="education" data-section="education">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="educationEyebrow">Background</p>
+        <h2 data-i18n="educationTitle">Education</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-date" data-i18n="educationKbtuDate">2025 — now</span>
+          <div><h3 data-i18n="educationKbtu">Kazakh-British Technical University</h3><p data-i18n="educationMajor">Major: Software Engineering</p></div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-date" data-i18n="educationSchoolDate">Previous</span>
+          <div><h3 data-i18n="educationSchool">Secondary School</h3><p data-i18n="educationSchoolText">A strong foundation in mathematics and natural sciences.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="subjects" data-section="subjects">
+      <div class="section-heading"><p class="eyebrow" data-i18n="subjectsEyebrow">Learning portfolio</p><h2 data-i18n="subjectsTitle">Selected subjects</h2></div>
+      <div class="cards grid-3">
+        <article class="card"><span class="card-index">01</span><h3 data-i18n="subjectOneTitle">Software Design</h3><p data-i18n="subjectOneText">Requirements, UML, architecture and maintainable component structures.</p></article>
+        <article class="card"><span class="card-index">02</span><h3 data-i18n="subjectTwoTitle">Programming</h3><p data-i18n="subjectTwoText">Algorithms and practical coding with attention to correctness and readability.</p></article>
+        <article class="card"><span class="card-index">03</span><h3 data-i18n="subjectThreeTitle">Web Development</h3><p data-i18n="subjectThreeText">Semantic HTML, responsive CSS and accessible JavaScript interactions.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="activities" data-section="activities">
+      <div class="section-heading"><p class="eyebrow" data-i18n="activitiesEyebrow">Beyond the classroom</p><h2 data-i18n="activitiesTitle">Activities & interests</h2></div>
+      <div class="interest-list">
+        <article><h3 data-i18n="activityOneTitle">Problem solving</h3><p data-i18n="activityOneText">Practising algorithms and turning complex tasks into clear steps.</p></article>
+        <article><h3 data-i18n="activityTwoTitle">Team projects</h3><p data-i18n="activityTwoText">Working with peers through planning, review and constructive feedback.</p></article>
+        <article><h3 data-i18n="activityThreeTitle">Continuous learning</h3><p data-i18n="activityThreeText">Exploring modern tools while keeping strong fundamentals.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects" data-section="projects">
+      <div class="section-heading"><p class="eyebrow" data-i18n="projectsEyebrow">Selected work</p><h2 data-i18n="projectsTitle">Projects & skills</h2></div>
+      <article class="featured-project">
+        <div class="project-visual" aria-hidden="true"><div class="window-bars"><i></i><i></i><i></i></div><div class="code-lines"><b></b><b></b><b></b><b></b></div></div>
+        <div class="project-copy"><p class="project-number">01 / 01</p><h3 data-i18n="projectTitle">Multilingual Student Portfolio</h3><p data-i18n="projectText">A responsive, accessible portfolio built with semantic HTML, modular CSS and vanilla JavaScript. It includes a persistent language selector and a privacy-focused content model.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+      </article>
+    </section>
+
+    <section class="section plans container" id="plans" data-section="plans">
+      <div class="section-heading"><p class="eyebrow" data-i18n="plansEyebrow">Future direction</p><h2 data-i18n="plansTitle">What comes next</h2></div>
+      <p class="plans-text" data-i18n="plansText">I plan to deepen my engineering fundamentals, contribute to practical team projects and build accessible systems that create measurable value.</p>
+    </section>
+
+    <section class="section contact container" id="contact" data-section="contact">
+      <div><p class="eyebrow" data-i18n="contactEyebrow">Contact</p><h2 data-i18n="contactTitle">Let’s connect.</h2></div>
+      <div class="contact-links"><a href="https://github.com/vilenshakur" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="privacy container" data-section="privacy">
+      <h2 data-i18n="privacyTitle">Privacy</h2>
+      <p data-i18n="privacyText">This portfolio does not collect personal data or use analytics. External links open third-party services governed by their own privacy policies.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><p>© <span id="year">2026</span> <span data-i18n="brandName">Vilen Shakur</span></p><p data-i18n="footerText">Built with HTML, CSS and JavaScript.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
